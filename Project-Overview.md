@@ -1,4 +1,3 @@
-
 # Final Project - System Command Executor via MQTT
 
 ## Project Overview & Motivation
@@ -11,7 +10,15 @@ This project aims to implement a complete system for **remote execution of Linux
 - Support historical access to past commands via `llseek` and `ioctl`.
 - Integrate a Python MQTT client as part of the embedded Linux image.
 
+---
 
+## 📊 System Architecture Diagram
+
+The following diagram illustrates the key components of the system and how they interact:
+
+![System Diagram](https://github.com/cu-ecen-aeld/final-project-Pooria4484/blob/main/output.png?raw=true)
+
+---
 
 ## Build System
 
@@ -26,15 +33,15 @@ The hardware platform selected for this project is **Raspberry Pi 3**.
 
 It is fully supported by the Yocto build system using the `meta-raspberrypi` layer.  
 Board Support Package and instructions:  
-🔗 [[meta-raspberrypi GitHub Repository](https://github.com/agherzan/meta-raspberrypi)](https://github.com/agherzan/meta-raspberrypi)
+🔗 [meta-raspberrypi GitHub Repository](https://github.com/agherzan/meta-raspberrypi)
 
 ---
 
 ## Open Source Dependencies
 
-- [[paho-mqtt](https://github.com/eclipse/paho.mqtt.python)](https://github.com/eclipse/paho.mqtt.python) – MQTT client in Python
-- [[mosquitto](https://mosquitto.org/)](https://mosquitto.org/) – MQTT broker for testing
-- [[busybox](https://busybox.net/)](https://busybox.net/) – lightweight shell tools for embedded systems
+- [paho-mqtt](https://github.com/eclipse/paho.mqtt.python) – MQTT client in Python
+- [mosquitto](https://mosquitto.org/) – MQTT broker for testing
+- [busybox](https://busybox.net/) – lightweight shell tools for embedded systems
 
 ---
 
@@ -61,13 +68,19 @@ Board Support Package and instructions:
 
 ---
 
-## Extended Concepts
+## Extended Concepts (New Content)
 
 These technologies are outside the course scope but included for real-world value:
 
 - **MQTT Protocol** for lightweight publish/subscribe messaging
 - **Python 3** integration in embedded Linux
 - **Remote command handling and execution**
+
+---
+
+## Shared Material
+
+This is an individual project and does not include any reused material from other courses or previous semesters.
 
 ---
 
@@ -78,7 +91,7 @@ All development will be hosted in this repository:
 - `/driver/` – Linux char device source code
 - `/mqtt-app/` – Python MQTT client script
 - `/images/` – Diagrams and architecture drawings
-- `/meta-...` – Yocto layer for integration
+- `/meta-.../` – Yocto layer for integration
 - `/docs/` – Markdown documentation and test results
 
 ---
@@ -94,12 +107,11 @@ All development will be hosted in this repository:
 ## Project Schedule
 
 The project is divided into 3 sprints. For details, see the  
-👉 [[Schedule Wiki Page](https://github.com/cu-ecen-aeld/final-project-Pooria4484/wiki/Schedule)](https://github.com/cu-ecen-aeld/final-project-Pooria4484/wiki/Schedule)
+👉 [Schedule Wiki Page](https://github.com/cu-ecen-aeld/final-project-Pooria4484/wiki/Schedule)
 
 ---
 
 ## GitHub Project Board
 
 All deliverables and sprint tasks are tracked here:  
-🔗 [[aesd-course-project-board-final](https://github.com/Pooria4484/aesd-course-project-board-final)](https://github.com/Pooria4484/aesd-course-project-board-final)
-```
+🔗 [aesd-course-project-board-final](https://github.com/Pooria4484/aesd-course-project-board-final)
