@@ -103,5 +103,3 @@ The project is divided into 3 sprints. For details, see the
 All deliverables and sprint tasks are tracked here:  
 🔗 [[aesd-course-project-board-final](https://github.com/Pooria4484/aesd-course-project-board-final)](https://github.com/Pooria4484/aesd-course-project-board-final)
 ```
-
----
