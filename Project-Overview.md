@@ -43,6 +43,10 @@ Board Support Package and instructions:
 - [mosquitto](https://mosquitto.org/) – MQTT broker for testing
 - [busybox](https://busybox.net/) – lightweight shell tools for embedded systems
 
+- A new Yocto layer `meta-mqtt-cmd` has been added to integrate the Python MQTT client into the target image.
+- The client is written in Python and will handle incoming system commands via MQTT topics.
+- Repo: [https://github.com/Pooria4484/mqtt-cmd-client](https://github.com/Pooria4484/mqtt-cmd-client)
+
 ---
 
 ## Previous Assignment Integration
