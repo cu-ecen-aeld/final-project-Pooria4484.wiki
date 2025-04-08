@@ -1,28 +1,26 @@
-#  Project Schedule - System Command Executor via MQTT
+# 🗓️ Project Schedule - System Command Executor via MQTT
 
 This project is organized into 3 sprints, following a logical progression from driver development to MQTT integration and final testing/documentation.
 
 ---
 
-##  Sprint Overview
+## 📅 Sprint Overview
 
 | Sprint   | Focus Area                                      | Status       |
 |----------|--------------------------------------------------|--------------|
-| Sprint 1 | Char driver setup with ioctl & llseek           | In Progress |
-| Sprint 2 | MQTT Python app & integration with char driver  |  Not Started |
-| Sprint 3 | Testing, optimization, final documentation       |  Not Started |
+| Sprint 1 | Yocto setup and base image build for RPi3        | ✅ Completed  |
+| Sprint 2 | MQTT Python app & integration with char driver   | 🔄 In Progress |
+| Sprint 3 | Testing, optimization, final documentation       | ⏳ Not Started |
 
 ---
 
-##  Sprint 1 – Char Driver Core Functionality
+## ✅ Sprint 1 – Yocto Environment Setup
 
 ### Goals:
-- Initialize `/dev/syscmd` character device
-- Implement `write` and `read` operations
-- Implement circular buffer to store last 10 commands
-- Add `llseek` support to seek within command history
-- Implement `AESDCHAR_IOCSEEKTO` using `unlocked_ioctl`
-- Integration and test within Raspberry Pi 3 via Yocto
+- Setup `build-rpi` using custom config
+- Add all custom layers (`meta-aesd`, `meta-mqtt-cmd`)
+- Confirm visibility of recipes using `bitbake-layers`
+- Build `core-image-base` for Raspberry Pi 3
 
 ---
 
@@ -30,25 +28,33 @@ This project is organized into 3 sprints, following a logical progression from d
 
 | Issue | Description | Link |
 |-------|-------------|------|
-| #1 | Implement initial char driver `/dev/syscmd` with write/read | [#1](https://github.com/cu-ecen-aeld/final-project-Pooria4484/issues/1) |
-| #2 | Add llseek support to navigate command history | [#2](https://github.com/cu-ecen-aeld/final-project-Pooria4484/issues/2) |
-| #3 | Implement AESDCHAR_IOCSEEKTO ioctl interface | [#3](https://github.com/cu-ecen-aeld/final-project-Pooria4484/issues/3) |
-| #4 | Integrate driver into Yocto build for RPi3 | [#4](https://github.com/cu-ecen-aeld/final-project-Pooria4484/issues/4) |
-| #5 | Test driver manually on Raspberry Pi 3 | [#5](https://github.com/cu-ecen-aeld/final-project-Pooria4484/issues/5) |
+| #6 | Setup Yocto build environment and build base image | [#6](https://github.com/cu-ecen-aeld/final-project-Pooria4484/issues/6) |
 
 ---
 
-## Project Board
+## 🚧 Sprint 2 – MQTT Python App
+
+### Goals:
+- Implement basic MQTT client in Python
+- Handle system command messages (e.g., `CMD:ls /etc`)
+- Integrate with `/dev/syscmd` driver
+- Test end-to-end publish/execute/response workflow
+
+### 🔗 Related Issues
+
+| Issue | Description | Link |
+|-------|-------------|------|
+| #7 | Implement initial MQTT client and test broker connection | [#7](https://github.com/cu-ecen-aeld/final-project-Pooria4484/issues/7) |
+
+---
+
+## ⏳ Sprint 3 – Final Testing & Documentation
+
+(Planned for later – not started)
+
+---
+
+## 📋 Project Board
 
 All sprint progress and tasks are tracked via this GitHub Project board:  
- [aesd-course-project-board-final](https://github.com/Pooria4484/aesd-course-project-board-final)
-
----
-
-## Sprint 2 – MQTT Python App
-
-(Planned for later – not started)
-
-## Sprint 3 – Final Tests & Documentation
-
-(Planned for later – not started)
+🔗 [aesd-course-project-board-final](https://github.com/Pooria4484/aesd-course-project-board-final)
