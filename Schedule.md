@@ -1,4 +1,3 @@
-```markdown
 # 🗓️ Project Schedule - System Command Executor via MQTT
 
 This project is organized into 3 sprints, following a logical progression from driver development to MQTT integration and final testing/documentation.
@@ -72,4 +71,3 @@ This project is organized into 3 sprints, following a logical progression from d
 
 All sprint progress and tasks are tracked via this GitHub Project board:  
 🔗 [aesd-course-project-board-final](https://github.com/Pooria4484/aesd-course-project-board-final)
-```
