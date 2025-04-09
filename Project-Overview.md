@@ -24,7 +24,8 @@ The following diagram illustrates the key components of the system and how they 
 ## Build System
 
 **Yocto** is used as the embedded build system for this project.  
-The final image will include the kernel module, Python MQTT application, and systemd integration.
+The final image will include the kernel module, Python MQTT application, and systemd integration.  
+The build includes `systemd` as the init system for managing services like the MQTT client.
 
 To support Python modules like `paho-mqtt`, the project includes the `meta-openembedded` layer (specifically `meta-python`).
 
@@ -83,7 +84,7 @@ These technologies are outside the course scope but included for real-world valu
 - **MQTT Protocol** for lightweight publish/subscribe messaging
 - **Python 3** integration in embedded Linux
 - **Remote command handling and execution**
-- **Systemd service management** for embedded application autostart
+- **Systemd Integration** for service management and auto-starting the MQTT Python client.
 - **meta-openembedded usage** for additional package availability
 
 ---
